@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>Admin Dashboard</h1>
+
+<button onclick="logout()">Logout</button>
+
+</header>
+
+
+
+<div class="dashboard">
+
+
+<div class="card">
+
+<h3>Total Employees</h3>
+
+<p id="employeeCount">0</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Total Tasks</h3>
+
+<p id="taskCount">0</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Completed Tasks</h3>
+
+<p id="completedCount">0</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Pending Tasks</h3>
+
+<p id="pendingCount">0</p>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<div class="container">
+
+
+<section class="box">
+
+
+<h2>Add Employee</h2>
+
+
+<input type="text" id="empName" placeholder="Employee Name">
+
+
+<input type="text" id="empUsername" placeholder="Username">
+
+
+<input type="password" id="empPassword" placeholder="Password">
+
+
+<button onclick="addEmployee()">
+Add Employee
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+<section class="box">
+
+
+<h2>Employees</h2>
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Name</th>
+<th>Username</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+
+
+<tbody id="employeeTable">
+
+
+</tbody>
+
+
+
+</table>
+
+
+
+</section>
+
+
+
+
+
+
+
+<section class="box">
+
+
+<h2>Create Task</h2>
+
+
+
+<input type="text" id="taskTitle" placeholder="Task Title">
+
+
+
+<select id="assignEmployee">
+
+
+<option value="">
+Select Employee
+</option>
+
+
+</select>
+
+
+
+
+<select id="taskPriority">
+
+<option>
+Low
+</option>
+
+<option>
+Medium
+</option>
+
+<option>
+High
+</option>
+
+
+</select>
+
+
+
+
+
+<select id="taskStatus">
+
+<option>
+Pending
+</option>
+
+<option>
+In Progress
+</option>
+
+<option>
+Completed
+</option>
+
+
+</select>
+
+
+
+
+
+<button onclick="addTask()">
+
+Assign Task
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+<section class="box">
+
+
+<h2>All Tasks</h2>
+
+
+<table>
+
+
+<thead>
+
+
+<tr>
+
+<th>ID</th>
+
+<th>Task</th>
+
+<th>Employee</th>
+
+<th>Priority</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+
+</thead>
+
+
+
+<tbody id="taskTable">
+
+
+</tbody>
+
+
+
+</table>
+
+
+
+</section>
+
+
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+<script src="admin.js"></script>
+
+
+</body>
+
+</html>
